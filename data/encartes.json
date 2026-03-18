@@ -1,0 +1,14 @@
+{
+  "title": "Confira nossos encartes",
+  "description": "As melhores ofertas todos os dias para você. Cadastre seu número para receber direto no seu celular",
+  "buttonText": "Ver encartes",
+  "imageSrc": "/uploads/Capa-encarte-front-site.png",
+  "imageAlt": "Encartes Supermercados Cometa",
+  "crudCard": {
+    "title": "CRUD de Encartes",
+    "description": "Gerencie encartes via operações de CRUD.",
+    "buttonText": "CRUD",
+    "imageSrc": "/uploads/slide4-1761745142178.jpg",
+    "imageAlt": "CRUD de Encartes"
+  }
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "slug": "serrinha",
+    "nome": "Loja Serrinha",
+    "endereco": "Av. Dr. Silas Munguba, 2965 - Serrinha",
+    "telefone": "(85) 3232-6631",
+    "horario": "Segunda a sábado das 6h às 00h • Domingo das 6h às 23h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada SERRINHA 02.webp",
+    "maps": "https://www.google.com/maps?q=Av.+Dr.+Silas+Munguba,+2965,+Fortaleza"
+  },
+  {
+    "slug": "ildefonso-albano",
+    "nome": "Loja Ildefonso Albano",
+    "endereco": "Rua Ildefonso Albano, 2260 – Aldeota",
+    "telefone": "(85) 3231-7740",
+    "horario": "Diariamente das 06h às 00h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_ildefonso_albano.jpeg",
+    "maps": "https://www.google.com/maps?q=Rua+Ildefonso+Albano,+2260,+Fortaleza"
+  },
+  {
+    "slug": "oliveira-paiva",
+    "nome": "Loja Oliveira Paiva",
+    "endereco": "Av. Oliveira Paiva, 1881 - Cidade dos Funcionários",
+    "telefone": "(85) 3271-1912",
+    "horario": "Diariamente das 06h às 00h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada OLIVEIRA PAIVA 03.webp",
+    "maps": "https://www.google.com/maps?q=Av.+Oliveira+Paiva,+1881,+Fortaleza"
+  },
+  {
+    "slug": "henrique-jorge",
+    "nome": "Loja Henrique Jorge",
+    "endereco": "Av. Senador Fernandes Távora, 1526 - Henrique Jorge",
+    "telefone": "(85) 3290-7404",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_henrique_jorge.jpeg",
+    "maps": "https://www.google.com/maps?q=Av.+Senador+Fernandes+T%C3%A1vora,+1526,+Fortaleza"
+  },
+  {
+    "slug": "jose-walter",
+    "nome": "Loja José Walter",
+    "endereco": "Av. N 1002, 2ª Etapa – José Walter",
+    "telefone": "(85) 3473-8425",
+    "horario": "Diariamente das 06h às 00h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_jose_walter.jpeg",
+    "maps": "https://www.google.com/maps?q=Av.+N,+1002,+Fortaleza"
+  },
+  {
+    "slug": "pinto-madeira",
+    "nome": "Loja Pinto Madeira",
+    "endereco": "Rua Pinto Madeira, 1340 – Aldeota",
+    "telefone": "(85) 3221-3135",
+    "horario": "Diariamente das 06h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_pinto_madeira.jpeg",
+    "maps": "https://www.google.com/maps?q=Rua+Pinto+Madeira,+1340,+Fortaleza"
+  },
+  {
+    "slug": "vila-velha",
+    "nome": "Loja Vila Velha",
+    "endereco": "Rua Pedro Sampaio, 778 - Barra do Ceará",
+    "telefone": "(85) 3284-2153",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_vila_velha.jpeg",
+    "maps": "https://www.google.com/maps?q=Rua+Pedro+Sampaio,+778,+Fortaleza"
+  },
+  {
+    "slug": "maracanau",
+    "nome": "Loja Maracanaú",
+    "endereco": "Rua Cap. Valdemar de Lima, 140 - Maracanaú",
+    "telefone": "(85) 3371-6116",
+    "horario": "Segunda a sábado das 6h às 00h • Domingo das 6h às 23h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_maracanau.jpeg",
+    "maps": "https://www.google.com/maps?q=Rua+Cap.+Valdemar+de+Lima,+140,+Maracana%C3%BA"
+  },
+  {
+    "slug": "julio-lima",
+    "nome": "Loja Júlio Lima",
+    "endereco": "Rua Dr. Júlio Lima, 676 - Cidade dos Funcionários",
+    "telefone": "(85) 3452-4244",
+    "horario": "Diariamente das 6h às 00h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_julio_lima.jpeg",
+    "maps": "https://www.google.com/maps?q=Rua+Dr.+J%C3%BAlio+Lima,+676,+Fortaleza"
+  },
+  {
+    "slug": "virgilio-tavora",
+    "nome": "Loja Virgílio Távora",
+    "endereco": "Av. Senador Virgílio Távora, 867 – Meireles",
+    "telefone": "(85) 3262-1710",
+    "horario": "Diariamente das 06h às 00h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_virgilio_tavora.jpeg",
+    "maps": "https://www.google.com/maps?q=Av.+Senador+Virg%C3%ADlio+T%C3%A1vora,+867,+Fortaleza"
+  },
+  {
+    "slug": "castelo-branco",
+    "nome": "Loja Castelo Branco",
+    "endereco": "Av. Presidente Castelo Branco, 5211",
+    "telefone": "(85) 3282-2446",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_castelo_branco.jpeg",
+    "maps": "https://www.google.com/maps?q=Av.+Presidente+Castelo+Branco,+5211,+Fortaleza"
+  },
+  {
+    "slug": "j-da-penha",
+    "nome": "Loja J da Penha",
+    "endereco": "Rua J da Penha, 700 - Centro",
+    "telefone": "(85) 3231-9751",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_j_penha.jpeg",
+    "maps": "https://www.google.com/maps?q=Rua+J+da+Penha,+700,+Fortaleza"
+  },
+  {
+    "slug": "13-de-maio",
+    "nome": "Loja 13 de Maio",
+    "endereco": "Av. 13 de Maio, 1060 - Bairro de Fátima",
+    "telefone": "(85) 3272-2737",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada FATIMA 29.webp",
+    "maps": "https://www.google.com/maps?q=Av.+13+de+Maio,+1060,+Fortaleza"
+  },
+  {
+    "slug": "osorio-de-paiva",
+    "nome": "Loja Osório de Paiva",
+    "endereco": "Av. Osório de Paiva, 6554 - Siqueira",
+    "telefone": "(85) 3498-1019",
+    "horario": "Segunda a sábado das 7h às 22h • Domingo das 7h às 18h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_osorio_paiva.jpeg",
+    "maps": "https://www.google.com/maps?q=Av.+Os%C3%B3rio+de+Paiva,+6554,+Fortaleza"
+  },
+  {
+    "slug": "frei-cirilo",
+    "nome": "Loja Frei Cirilo",
+    "endereco": "Av. Frei Cirilo, 4027 - Messejana",
+    "telefone": "(85) 3274-1300",
+    "horario": "Diariamente das 6h45 às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_frei_cirilo.jpeg",
+    "maps": "https://www.google.com/maps?q=Av.+Frei+Cirilo,+4027,+Fortaleza"
+  },
+  {
+    "slug": "joaquim-felicio",
+    "nome": "Loja Joaquim Felício",
+    "endereco": "Rua Joaquim Felício, 809 - Messejana",
+    "telefone": "(85) 3274-1118",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_joaquim_felicio.jpeg",
+    "maps": "https://www.google.com/maps?q=Rua+Joaquim+Fel%C3%ADcio,+809,+Fortaleza"
+  },
+  {
+    "slug": "waldir-diogo",
+    "nome": "Loja Waldir Diogo",
+    "endereco": "Rua Waldir Diogo, 1138 - Parque São José",
+    "telefone": "(85) 3484-6173",
+    "horario": "Diariamente das 6h45 às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_waldir_diogo.jpeg",
+    "maps": "https://www.google.com/maps?q=Rua+Waldir+Diogo,+1138,+Fortaleza"
+  },
+  {
+    "slug": "joao-carlos",
+    "nome": "Loja João Carlos",
+    "endereco": "Av. Governador João Carlos, 858 - Serrinha",
+    "telefone": "(85) 3292-2223",
+    "horario": "Diariamente das 7h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_gov_joao_carlos.jpeg",
+    "maps": "https://www.google.com/maps?q=Av.+Governador+Jo%C3%A3o+Carlos,+858,+Fortaleza"
+  },
+  {
+    "slug": "jose-leon",
+    "nome": "Loja José Leon",
+    "endereco": "Rua José Leon, 1120 - Cidade dos Funcionários",
+    "telefone": "(85) 3275-9180",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_jose_leon.png",
+    "maps": "https://www.google.com/maps?q=Rua+Jos%C3%A9+Leon,+1120,+Fortaleza"
+  },
+  {
+    "slug": "perimetral",
+    "nome": "Loja Perimetral",
+    "endereco": "Av. Coronel Matos Dourado, 1280 - Dom Lustosa",
+    "telefone": "(85) 3235-2708",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_perimetral.jpeg",
+    "maps": "https://www.google.com/maps?q=Av.+Coronel+Matos+Dourado,+1280,+Fortaleza"
+  },
+  {
+    "slug": "antonio-sales",
+    "nome": "Loja Antônio Sales",
+    "endereco": "Av. Antonio Sales, 1800 - Dionísio Torres",
+    "telefone": "(85) 3246-7679",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_antonio_Sales.jpeg",
+    "maps": "https://www.google.com/maps?q=Av.+Antonio+Sales,+1800,+Fortaleza"
+  },
+  {
+    "slug": "siqueira",
+    "nome": "Loja Siqueira",
+    "endereco": "Av. Osório de Paiva, 2951 - Siqueira",
+    "telefone": "(85) 3484-4221",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/lojas/siqueira.jpg",
+    "maps": "https://www.google.com/maps?q=Av.+Os%C3%B3rio+de+Paiva,+2951,+Fortaleza"
+  },
+  {
+    "slug": "engenheiro-santana-jr",
+    "nome": "Loja Eng. Santana Jr.",
+    "endereco": "Av. Eng. Santana Jr., 699 – Cocó",
+    "telefone": "(85) 3265-1442",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada ENG SANTANA JR 24.webp",
+    "maps": "https://www.google.com/maps?q=Av.+Eng.+Santana+Jr.,+699,+Fortaleza"
+  },
+  {
+    "slug": "rua-sao-paulo",
+    "nome": "Loja Rua São Paulo (Centro)",
+    "endereco": "Rua São Paulo, 1648 – Centro",
+    "telefone": "(85) 3512-1725",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_sao_paulo.png",
+    "maps": "https://www.google.com/maps?q=Rua+S%C3%A3o+Paulo,+1648,+Fortaleza"
+  },
+  {
+    "slug": "padre-antonio-tomas",
+    "nome": "Loja Padre Antônio Tomás",
+    "endereco": "Av. Padre Antônio Tomás, 871 – Aldeota",
+    "telefone": "(85) 3224-0233",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada PDE ANT TOMAS 26.webp",
+    "maps": "https://www.google.com/maps?q=Av.+Padre+Ant%C3%B4nio+Tom%C3%A1s,+871,+Fortaleza"
+  },
+  {
+    "slug": "tiburcio-cavalcante",
+    "nome": "Loja Tibúrcio Cavalcante",
+    "endereco": "R. Tibúrcio Cavalcante, 1885 – Meireles",
+    "telefone": "(85) 3244-6016",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada TIBURCIO CAVALCANTE 27.webp",
+    "maps": "https://www.google.com/maps?q=R.+Tib%C3%BArcio+Cavalcante,+1885,+Fortaleza"
+  },
+  {
+    "slug": "jovita-feitosa",
+    "nome": "Loja Jovita Feitosa",
+    "endereco": "Av. Jovita Feitosa, 2580 – Parquelândia",
+    "telefone": "(85) 3512-1728",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada JOVITA FEITOSA 28.webp",
+    "maps": "https://www.google.com/maps?q=Av.+Jovita+Feitosa,+2580,+Fortaleza"
+  },
+  {
+    "slug": "fatima",
+    "nome": "Loja Fátima",
+    "endereco": "Av. Deputado Oswaldo Studart, 200 – Fátima",
+    "telefone": "(85) 3512-1729",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/lojas/fatima.jpeg",
+    "maps": "https://www.google.com/maps?q=Av.+Deputado+Oswaldo+Studart,+200,+Fortaleza"
+  },
+  {
+    "slug": "beni-de-carvalho",
+    "nome": "Loja Beni de Carvalho",
+    "endereco": "Av. Senador Virgílio Távora, 2201 – Aldeota",
+    "telefone": "(85) 3512-1730",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada BENI DE CARVALHO 30.webp",
+    "maps": "https://www.google.com/maps?q=Av.+Senador+Virg%C3%ADlio+T%C3%A1vora,+2201,+Fortaleza"
+  },
+  {
+    "slug": "maraponga",
+    "nome": "Loja Maraponga",
+    "endereco": "Av. Godofredo Maciel, 1945 - Maraponga",
+    "telefone": "(85) 3512-1832",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_maraponga.png",
+    "maps": "https://www.google.com/maps?q=Av.+Godofredo+Maciel,+1945,+Fortaleza"
+  },
+  {
+    "slug": "kennedy",
+    "nome": "Loja Kennedy",
+    "endereco": "Rua Franceses, 350 - Presidente Kennedy",
+    "telefone": "(85) 3512-1733",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_kennedy.png",
+    "maps": "https://www.google.com/maps?q=Rua+Franceses,+350,+Fortaleza"
+  },
+  {
+    "slug": "edilson-brasil-soares",
+    "nome": "Loja Edilson Brasil Soares",
+    "endereco": "Av. Edilson Brasil Soares, 1167",
+    "telefone": "(85) 3512-1734",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada EDILSON B 34.webp",
+    "maps": "https://www.google.com/maps?q=Av.+Edilson+Brasil+Soares,+1167,+Fortaleza"
+  },
+  {
+    "slug": "francisco-sa",
+    "nome": "Loja Francisco Sá",
+    "endereco": "Av. Francisco Sá, 2670",
+    "telefone": "(85) 3512-1735",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_francisco_Sa.webp",
+    "maps": "https://www.google.com/maps?q=Av.+Francisco+S%C3%A1,+2670,+Fortaleza"
+  },
+  {
+    "slug": "eusebio",
+    "nome": "Loja Eusébio",
+    "endereco": "Av. Eusébio de Queiroz, 2880",
+    "telefone": "(85) 3512-1736",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada 2 EUSEBIO  36.webp",
+    "maps": "https://www.google.com/maps?q=Av.+Eus%C3%A9bio+de+Queiroz,+2880,+Eus%C3%A9bio"
+  },
+  {
+    "slug": "passare",
+    "nome": "Loja Passaré",
+    "endereco": "Av. Dr. Silas Munguba, 4301",
+    "telefone": "(85) 3512-1737",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada PASSARÉ 02.webp",
+    "maps": "https://www.google.com/maps?q=Av.+Dr.+Silas+Munguba,+4301,+Fortaleza"
+  },
+  {
+    "slug": "washington-soares",
+    "nome": "Loja Washington Soares",
+    "endereco": "Av. Washington Soares, 7263",
+    "telefone": "(85) 3512-1738",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_washington.png",
+    "maps": "https://www.google.com/maps?q=Av.+Washington+Soares,+7263,+Fortaleza"
+  },
+  {
+    "slug": "joao-pessoa",
+    "nome": "Loja João Pessoa",
+    "endereco": "Rua Desembargador Praxedes, 163",
+    "telefone": "(85) 3512-1740",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_joao_pessoa.png",
+    "maps": "https://www.google.com/maps?q=Rua+Desembargador+Praxedes,+163,+Fortaleza"
+  },
+  {
+    "slug": "joao-xxiii",
+    "nome": "Loja João XXIII",
+    "endereco": "Rua Aluisio Azevedo, 86",
+    "telefone": "(85) 3512-1742",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/Fachada Cometa Joao XXIII 42.webp",
+    "maps": "https://www.google.com/maps?q=Rua+Aluisio+Azevedo,+86,+Fortaleza"
+  },
+  {
+    "slug": "montese",
+    "nome": "Loja Montese",
+    "endereco": "Rua Barão de Sobral, 687 - Lj 01",
+    "telefone": "(85) 3512-1744",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_montese.png",
+    "maps": "https://www.google.com/maps?q=Rua+Bar%C3%A3o+de+Sobral,+687,+Fortaleza"
+  },
+  {
+    "slug": "patio-oliveira-paiva",
+    "nome": "Loja Pátio Oliveira Paiva",
+    "endereco": "Av. Oliveira Paiva, 1350",
+    "telefone": "(85) 3512-1745",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_patio_oliveira_paiva.png",
+    "maps": "https://www.google.com/maps?q=Av.+Oliveira+Paiva,+1350,+Fortaleza"
+  },
+  {
+    "slug": "conj-pref-jose-walter",
+    "nome": "Loja Conj. Pref. José Walter",
+    "endereco": "—",
+    "telefone": "",
+    "horario": "",
+    "estacionamento": "",
+    "img": "/uploads/loja_jose_walter.png",
+    "maps": ""
+  },
+  {
+    "slug": "gomes-de-matos",
+    "nome": "Loja Gomes de Matos",
+    "endereco": "Av. Gomes de Matos, 1270",
+    "telefone": "(85) 3512-1747",
+    "horario": "Diariamente das 6h às 22h",
+    "estacionamento": "Estacionamento disponível para clientes",
+    "img": "/uploads/loja_gomes_mato.png",
+    "maps": "https://www.google.com/maps?q=Av.+Gomes+de+Matos,+1270,+Fortaleza"
+  }
+]

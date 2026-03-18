@@ -1,0 +1,44 @@
+[
+  {
+    "id": "encarte-001",
+    "titulo": "Ofertas da Semana",
+    "imagem": "/uploads/encarte01_page-0001.jpg",
+    "pdf": "/uploads/encarte01.pdf",
+    "validadeDe": "2025-10-01",
+    "validadeAte": "2025-10-10",
+    "lojas": [
+      1,
+      10,
+      20
+    ]
+  },
+  {
+    "id": "encarte-002",
+    "titulo": "Promoção Hortifruti",
+    "imagem": "/uploads/encarte02encarte-p1.jpg",
+    "pdf": "/uploads/encarte02.pdf",
+    "validadeDe": "2025-10-05",
+    "validadeAte": "2025-10-12",
+    "pages": [
+      "/uploads/encarte02encarte-p1.jpg",
+      "/uploads/encarte02encarte-p2.jpg"
+    ]
+  },
+  {
+    "id": "encarte-003",
+    "titulo": "Festival de Limpeza",
+    "imagem": "/uploads/1763735537432-9293d2d1-f857-475a-81a2-f7b991a0783d_1.jpg",
+    "pdf": "/uploads/encarte03.pdf",
+    "validadeDe": "2025-09-15",
+    "validadeAte": "2025-09-22",
+    "lojas": [
+      8,
+      34,
+      39
+    ],
+    "pages": [
+      "/uploads/encarte03encarte-p1.jpg",
+      "/uploads/encarte03encarte-p2.jpg"
+    ]
+  }
+]

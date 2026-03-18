@@ -1,0 +1,13 @@
+{
+    "title": "Descontos e vantagens com nosso Clube de Benefícios",
+    "logo": "/logo_clube.svg",
+    "qrcode": "/qrcode.png",
+    "playstore": "/playstore.png",
+    "appstore": "/appstore.png",
+    "phones": "/smartphone-app-clube-tem-mais-pra-voce.png",
+    "button": {
+        "text": "Cadastrar",
+        "link": "https://clube.cometasupermercados.com.br/home"
+    },
+    "description": "Escaneie o QR-code, baixe o app Clube Tem Mais Pra Você e aproveite as vantagens."
+}

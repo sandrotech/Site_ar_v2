@@ -1,0 +1,30 @@
+{
+    "title": "Dicas, novidades e eventos",
+    "style": {
+        "titleSize": 3,
+        "titleColor": "#0C266E",
+        "cardTitleSize": 50,
+        "cardTextSize": 15,
+        "textColor": "#FFFFFF"
+    },
+  "cards": [
+    {
+      "image": "/banner-dicas-front-site-.png",
+      "title": "Workshop de churrasco",
+      "description": "Evento realizado em nossas lojas...",
+      "link": "/midias/workshop-de-churrasco"
+    },
+    {
+      "image": "/banner-dicas-front-site-receita-.png",
+      "title": "Receitas rápidas",
+      "description": "Dicas em receitas...",
+      "link": "/midias/receitas"
+    },
+    {
+      "image": "/banner-dicas-front-site-sao-joao-.png",
+      "title": "São João",
+      "description": "Comemoramos as festas Juninas...",
+      "link": "/midias/sao-joao"
+    }
+  ]
+}
